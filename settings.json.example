@@ -1,0 +1,12 @@
+{
+  "username": "your_username",
+  "password": "your_password",
+  "retry_interval_seconds": 2,
+  "monitor_duration_minutes": 5,
+  "target_days_ahead": 5,
+  "court_id": 2,
+  "time_slot_id": 1230,
+  "book_any_slot": false,
+  "headless": false,
+  "scheduled_start": null
+}

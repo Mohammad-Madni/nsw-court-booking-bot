@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Bot runtime output
+book.png
+*.log
+logs/
+*.pid
+
+# Local secrets (use settings.json.example as template)
+settings.json
+
+# Optional Chrome profile
+chrome_profile/
