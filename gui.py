@@ -1,3 +1,5 @@
+import ssl_fix  # noqa: F401 — must run before urllib / requests / chromedriver
+
 import queue
 
 import tkinter as tk

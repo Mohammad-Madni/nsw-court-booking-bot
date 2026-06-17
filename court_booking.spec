@@ -1,6 +1,8 @@
 # -*- mode: python ; coding: utf-8 -*-
 import os
 
+from PyInstaller.utils.hooks import collect_data_files
+
 block_cipher = None
 project_dir = os.path.abspath('.')
 
@@ -8,8 +10,10 @@ a = Analysis(
     ['gui.py'],
     pathex=[project_dir],
     binaries=[],
-    datas=[('settings.json', '.')],
+    datas=[('settings.json', '.')] + collect_data_files('certifi'),
     hiddenimports=[
+        'ssl_fix',
+        'certifi',
         'selenium',
         'selenium.webdriver',
         'selenium.webdriver.common.by',
@@ -21,7 +25,7 @@ a = Analysis(
     ],
     hookspath=[],
     hooksconfig={},
-    runtime_hooks=[],
+    runtime_hooks=['pyi_rth_ssl.py'],
     excludes=[],
     win_no_prefer_redirects=False,
     win_private_assemblies=False,

@@ -1,4 +1,5 @@
 import json
+import ssl_fix  # noqa: F401 — must run before urllib / requests / chromedriver
 from time import sleep
 from random import randint
 from datetime import datetime, timedelta
